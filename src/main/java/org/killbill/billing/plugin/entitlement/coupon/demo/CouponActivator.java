@@ -20,11 +20,11 @@ package org.killbill.billing.plugin.entitlement.coupon.demo;
 import org.killbill.billing.entitlement.plugin.api.EntitlementPluginApi;
 import org.killbill.billing.osgi.api.OSGIPluginProperties;
 import org.killbill.billing.osgi.libs.killbill.KillbillActivatorBase;
+import org.killbill.billing.plugin.core.PluginServlet;
 import org.osgi.framework.BundleContext;
 import org.osgi.service.log.LogService;
 
 import javax.servlet.Servlet;
-import javax.servlet.http.HttpServlet;
 import java.util.Hashtable;
 
 public class CouponActivator extends KillbillActivatorBase {
@@ -52,7 +52,7 @@ public class CouponActivator extends KillbillActivatorBase {
         // Do additional work on shutdown (optional)
     }
 
-    private void registerServlet(final BundleContext context, final HttpServlet servlet) {
+    private void registerServlet(final BundleContext context, final PluginServlet servlet) {
         final Hashtable<String, String> props = new Hashtable<String, String>();
         props.put(OSGIPluginProperties.PLUGIN_NAME_PROP, PLUGIN_NAME);
         registrar.registerService(context, Servlet.class, servlet, props);

@@ -18,23 +18,12 @@ package org.killbill.billing.plugin.entitlement.coupon.demo;
 
 import com.google.common.base.Predicate;
 import com.google.common.collect.Iterables;
-
 import org.killbill.billing.account.api.Account;
 import org.killbill.billing.account.api.AccountApiException;
-import org.killbill.billing.catalog.api.CatalogApiException;
-import org.killbill.billing.catalog.api.Plan;
-import org.killbill.billing.catalog.api.PlanPhase;
-import org.killbill.billing.catalog.api.PlanPhasePriceOverride;
-import org.killbill.billing.catalog.api.PlanPhaseSpecifier;
+import org.killbill.billing.catalog.api.*;
 import org.killbill.billing.entitlement.api.BaseEntitlementWithAddOnsSpecifier;
 import org.killbill.billing.entitlement.api.EntitlementSpecifier;
-import org.killbill.billing.entitlement.plugin.api.EntitlementContext;
-import org.killbill.billing.entitlement.plugin.api.EntitlementPluginApi;
-import org.killbill.billing.entitlement.plugin.api.EntitlementPluginApiException;
-import org.killbill.billing.entitlement.plugin.api.OnFailureEntitlementResult;
-import org.killbill.billing.entitlement.plugin.api.OnSuccessEntitlementResult;
-import org.killbill.billing.entitlement.plugin.api.OperationType;
-import org.killbill.billing.entitlement.plugin.api.PriorEntitlementResult;
+import org.killbill.billing.entitlement.plugin.api.*;
 import org.killbill.billing.osgi.libs.killbill.OSGIKillbillAPI;
 import org.killbill.billing.osgi.libs.killbill.OSGIKillbillClock;
 import org.killbill.billing.payment.api.PluginProperty;
@@ -48,8 +37,6 @@ import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.LinkedList;
 import java.util.List;
-
-import javax.annotation.Nullable;
 
 public class CouponDemoEntitlementPluginApi implements EntitlementPluginApi {
 

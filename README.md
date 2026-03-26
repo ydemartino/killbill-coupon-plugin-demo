@@ -11,6 +11,7 @@ Release builds are available on [Maven Central](http://search.maven.org/#search%
 | 0.0.y          | 0.18.z            |
 | 0.0.y          | 0.20.z            |
 | 0.1.y          | 0.22.z            |
+| 0.2.y          | 0.24.z            |
 
 ## Description
 

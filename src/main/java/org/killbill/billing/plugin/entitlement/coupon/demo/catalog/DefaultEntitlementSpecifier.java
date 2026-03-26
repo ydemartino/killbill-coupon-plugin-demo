@@ -16,11 +16,11 @@
 
 package org.killbill.billing.plugin.entitlement.coupon.demo.catalog;
 
-import java.util.List;
-
 import org.killbill.billing.catalog.api.PlanPhasePriceOverride;
 import org.killbill.billing.catalog.api.PlanPhaseSpecifier;
 import org.killbill.billing.entitlement.api.EntitlementSpecifier;
+
+import java.util.List;
 
 public class DefaultEntitlementSpecifier implements EntitlementSpecifier {
 
@@ -39,6 +39,11 @@ public class DefaultEntitlementSpecifier implements EntitlementSpecifier {
 
     @Override
     public Integer getBillCycleDay() {
+        return null;
+    }
+
+    @Override
+    public Integer getQuantity() {
         return null;
     }
 
